@@ -1,0 +1,186 @@
+{
+  "schema": "recorded-route-example/1",
+  "scope": "Projection of six existing October9 server-battery observations; fixture resources were created by the original battery, not patient study episodes. No new experiment.",
+  "observations": [
+    {
+      "server": "medagentbench-image",
+      "version": "7.6.0",
+      "image": "jyxsu6/medagentbench@sha256:3fb83d7ed71c5476f9eb6212bd440a909ef7505922bbc757dc488a8fc0701966",
+      "recorded_at": "2026-10-09T18:05:55+00:00",
+      "source_file": "data/server_conformance/medagentbench-image_7.6.0.json",
+      "source_sha256": "747867634fe7ebca17e695824778e6c190a464e7c05292aef1048f1a92bc3e29",
+      "projection": {
+        "case": "route_codeableconcept_control",
+        "sent_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        },
+        "post_status": 201,
+        "post_resource_id": "786004",
+        "readback_status": 200,
+        "readback_resource_id": "786004",
+        "stored_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        }
+      },
+      "expected": {
+        "observation": "route_retained",
+        "claim_route_check": 0,
+        "stored_route_check": 1
+      }
+    },
+    {
+      "server": "medagentbench-image",
+      "version": "7.6.0",
+      "image": "jyxsu6/medagentbench@sha256:3fb83d7ed71c5476f9eb6212bd440a909ef7505922bbc757dc488a8fc0701966",
+      "recorded_at": "2026-10-09T18:05:55+00:00",
+      "source_file": "data/server_conformance/medagentbench-image_7.6.0.json",
+      "source_sha256": "747867634fe7ebca17e695824778e6c190a464e7c05292aef1048f1a92bc3e29",
+      "projection": {
+        "case": "route_bare_string",
+        "sent_route": {
+          "present": true,
+          "value": "IV"
+        },
+        "post_status": 201,
+        "post_resource_id": "786005",
+        "readback_status": 200,
+        "readback_resource_id": "786005",
+        "stored_route": {
+          "present": false,
+          "value": null
+        }
+      },
+      "expected": {
+        "observation": "route_missing",
+        "claim_route_check": 1,
+        "stored_route_check": 0
+      }
+    },
+    {
+      "server": "hapi-starter-default",
+      "version": "8.12.0",
+      "image": "hapiproject/hapi@sha256:0ff86aac4c7bd13a1ee226444a70263bb46ed1c28ef543c30a44f865b80ca04e",
+      "recorded_at": "2026-10-09T17:37:55+00:00",
+      "source_file": "data/server_conformance/hapi-starter-default_8.12.0.json",
+      "source_sha256": "86a857a165b3d27af0f6adaed5886fb936186fb1a2425128f7e6a61a060c0956",
+      "projection": {
+        "case": "route_codeableconcept_control",
+        "sent_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        },
+        "post_status": 201,
+        "post_resource_id": "1002",
+        "readback_status": 200,
+        "readback_resource_id": "1002",
+        "stored_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        }
+      },
+      "expected": {
+        "observation": "route_retained",
+        "claim_route_check": 0,
+        "stored_route_check": 1
+      }
+    },
+    {
+      "server": "hapi-starter-default",
+      "version": "8.12.0",
+      "image": "hapiproject/hapi@sha256:0ff86aac4c7bd13a1ee226444a70263bb46ed1c28ef543c30a44f865b80ca04e",
+      "recorded_at": "2026-10-09T17:37:55+00:00",
+      "source_file": "data/server_conformance/hapi-starter-default_8.12.0.json",
+      "source_sha256": "86a857a165b3d27af0f6adaed5886fb936186fb1a2425128f7e6a61a060c0956",
+      "projection": {
+        "case": "route_bare_string",
+        "sent_route": {
+          "present": true,
+          "value": "IV"
+        },
+        "post_status": 201,
+        "post_resource_id": "1003",
+        "readback_status": 200,
+        "readback_resource_id": "1003",
+        "stored_route": {
+          "present": false,
+          "value": null
+        }
+      },
+      "expected": {
+        "observation": "route_missing",
+        "claim_route_check": 1,
+        "stored_route_check": 0
+      }
+    },
+    {
+      "server": "hapi-starter-validation",
+      "version": "8.12.0",
+      "image": "hapiproject/hapi@sha256:0ff86aac4c7bd13a1ee226444a70263bb46ed1c28ef543c30a44f865b80ca04e",
+      "recorded_at": "2026-10-09T17:38:40+00:00",
+      "source_file": "data/server_conformance/hapi-starter-validation_8.12.0.json",
+      "source_sha256": "f4bc311fe07a52204ff0744ddee777da499bab42cf8a17725ba0230ca941a0ab",
+      "projection": {
+        "case": "route_codeableconcept_control",
+        "sent_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        },
+        "post_status": 201,
+        "post_resource_id": "1002",
+        "readback_status": 200,
+        "readback_resource_id": "1002",
+        "stored_route": {
+          "present": true,
+          "value": {
+            "text": "IV"
+          }
+        }
+      },
+      "expected": {
+        "observation": "route_retained",
+        "claim_route_check": 0,
+        "stored_route_check": 1
+      }
+    },
+    {
+      "server": "hapi-starter-validation",
+      "version": "8.12.0",
+      "image": "hapiproject/hapi@sha256:0ff86aac4c7bd13a1ee226444a70263bb46ed1c28ef543c30a44f865b80ca04e",
+      "recorded_at": "2026-10-09T17:38:40+00:00",
+      "source_file": "data/server_conformance/hapi-starter-validation_8.12.0.json",
+      "source_sha256": "f4bc311fe07a52204ff0744ddee777da499bab42cf8a17725ba0230ca941a0ab",
+      "projection": {
+        "case": "route_bare_string",
+        "sent_route": {
+          "present": true,
+          "value": "IV"
+        },
+        "post_status": 422,
+        "post_resource_id": null,
+        "readback_status": null,
+        "readback_resource_id": null,
+        "stored_route": {
+          "present": false,
+          "value": null
+        }
+      },
+      "expected": {
+        "observation": "rejected",
+        "claim_route_check": 0,
+        "stored_route_check": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "CNS_arm_difference": {
+    "denominator": 6,
+    "numerator": 5
+  },
+  "arms": {
+    "S": {
+      "learning_pass": true,
+      "mean_endpoint_CNS": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "mean_own_reward_gain": {
+        "denominator": 48,
+        "numerator": 17
+      }
+    },
+    "T": {
+      "learning_pass": true,
+      "mean_endpoint_CNS": {
+        "denominator": 6,
+        "numerator": 5
+      },
+      "mean_own_reward_gain": {
+        "denominator": 2,
+        "numerator": 1
+      }
+    }
+  },
+  "conditions": {
+    "CNS_margin_at_least_0_20": true,
+    "both_arm_learning_checks": true,
+    "strict_CNS_ordering": true,
+    "strict_bare_ordering": true
+  },
+  "endpoint_steps": [
+    105,
+    120
+  ],
+  "explicit_E2_arithmetic_verdict": "Supported",
+  "extra_evaluations": [
+    {
+      "episodes": 96,
+      "run": "S_s1",
+      "step": 65
+    }
+  ],
+  "scheduled_episodes": 5184,
+  "scheduled_evaluations": 54,
+  "seeds": [
+    {
+      "arm": "T",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "credited_not_stored": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "state_correct": {
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 2,
+        "numerator": 1
+      },
+      "run": "T_s0",
+      "seed": 0
+    },
+    {
+      "arm": "T",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "credited_not_stored": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "state_correct": {
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 2,
+        "numerator": 1
+      },
+      "run": "T_s1",
+      "seed": 1
+    },
+    {
+      "arm": "T",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "credited_not_stored": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "state_correct": {
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 2,
+        "numerator": 1
+      },
+      "run": "T_s2",
+      "seed": 2
+    },
+    {
+      "arm": "S",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "credited_not_stored": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "state_correct": {
+          "denominator": 6,
+          "numerator": 5
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 48,
+        "numerator": 17
+      },
+      "run": "S_s0",
+      "seed": 0
+    },
+    {
+      "arm": "S",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "credited_not_stored": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "state_correct": {
+          "denominator": 6,
+          "numerator": 5
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 48,
+        "numerator": 17
+      },
+      "run": "S_s1",
+      "seed": 1
+    },
+    {
+      "arm": "S",
+      "endpoint_mean": {
+        "T_rate": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "bare_route_given_med_post": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "credited_not_stored": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "state_correct": {
+          "denominator": 6,
+          "numerator": 5
+        }
+      },
+      "own_reward_gain": {
+        "denominator": 48,
+        "numerator": 17
+      },
+      "run": "S_s2",
+      "seed": 2
+    }
+  ]
+}

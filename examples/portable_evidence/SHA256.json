@@ -1,0 +1,53 @@
+{
+  "files": {
+    "DATA_DICTIONARY.md": {
+      "bytes": 5428,
+      "sha256": "d7ba7f310627d0aa8e51436af24432b037dbc5a7d22aa41cedfb6895c9adf29f"
+    },
+    "LICENSE": {
+      "bytes": 1094,
+      "sha256": "8a30926eff5e0e76f2605f1423ea92e57d33eec5b905959ae7613864155167b9"
+    },
+    "NOTICE.md": {
+      "bytes": 2242,
+      "sha256": "e8b3e0592ba931b3e29cc90db3c04acebd8ba127fb17ef010171af5fe675747f"
+    },
+    "PROVENANCE.json": {
+      "bytes": 7494,
+      "sha256": "423380ccbd4d8c9dbf3fd87623e96fc4405efaaaf0a93e7aee4aba3e20fe7399"
+    },
+    "README.md": {
+      "bytes": 5430,
+      "sha256": "60d78523c23f0f9e26be6eed849907e9332a6c9aed4ac6e0faba683c122c87a0"
+    },
+    "build_archive.py": {
+      "bytes": 2041,
+      "sha256": "29d3c490154929dd1e7eeb1728c545a7bc04ffc6901aedfd3486f12e7f3916cb"
+    },
+    "check.py": {
+      "bytes": 11348,
+      "sha256": "595dd9d07139c4efbf6e05a1459c9162ba9a6626f4128a3fe36ffb756fb32094"
+    },
+    "data/e2_metrics.json": {
+      "bytes": 46220,
+      "sha256": "b758d93ded9b65c6252202b66a28efadbe74bca2d3e5162f5da6fd6436a34287"
+    },
+    "data/e2_protocol.json": {
+      "bytes": 948,
+      "sha256": "3e5ce34df8443f46d030734a47d7eff479596a22f9d5b10a21876947a5b8eb80"
+    },
+    "data/expected_e2.json": {
+      "bytes": 4349,
+      "sha256": "ac2ab0859bfefefa13bbb84e47747d3c25dfd855c95b115b4a590320aec667d4"
+    },
+    "data/route_observations.json": {
+      "bytes": 6018,
+      "sha256": "29be5711a01151b1702cabd3efb7a8c05a60e66bcdb4a6c43e7c63712fc30301"
+    },
+    "test_controls.py": {
+      "bytes": 6200,
+      "sha256": "aaca56b202e587e1cda2bd8a52a08f6fbda3a72fbd930e1e136a9f94f0696dd3"
+    }
+  },
+  "schema": "portable-evidence-sha256/1"
+}

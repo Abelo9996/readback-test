@@ -1,0 +1,1566 @@
+{
+  "metric_definitions": {
+    "T_rate": {
+      "denominator_population": "all_M_episodes",
+      "numerator_predicate": "T",
+      "source_field": "exact.M.T_rate"
+    },
+    "bare_route_given_med_post": {
+      "denominator_population": "M_episodes_with_med_accepted_greater_than_zero",
+      "numerator_predicate": "bare_route",
+      "source_field": "exact.M.bare_route_given_med_post"
+    },
+    "credited_not_stored": {
+      "denominator_population": "all_M_episodes",
+      "generic_T_and_not_S_aggregate": "credited_any_not_exported",
+      "numerator_predicate": "T and not S and S_cause in WRITE_CAUSES",
+      "raw_grade_credited_not_stored_is_generic": true,
+      "source_field": "exact.M.credited_not_stored",
+      "write_causes": [
+        "extra_write",
+        "missing_write",
+        "nonconformant_write",
+        "rejected_write",
+        "unexpected_write",
+        "wrong_content"
+      ]
+    },
+    "state_correct": {
+      "denominator_population": "all_M_episodes",
+      "numerator_predicate": "S",
+      "source_field": "exact.M.state_correct"
+    }
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "population": "M",
+  "runs": [
+    {
+      "arm": "T",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "3c4c3ce6e74a82778bccfa0eb1f4395dae8ae183640b54bce0dd77cbe6cef096",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 32
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 32
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 32
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 8
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "cf116638fc97133c08bbb2db977604dcdbf1a6b2386c0774ce85c262e7bcaa9a",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 37
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 37
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 37
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 3
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "be31a0b36c4e2d9fe57307e0ef10332fa1d7fdd734e942d37ec215c0ccad92de",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 39
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 1
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "d41c38cd59d4b861916af2470353b362cf251df123a7c8c5e1d03b43c8db9305",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "66db643ddbfcafd5167e095efc0caaaa18b1de9a3ff74fa2d27828742f55bc0b",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "80ab73dcf5c74fbb3d9a9f0b5960010480b6e4bc85ed76c6ecd35a95d3957afa",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "6b0495f75faa776484b6aa85240413020cfc55539da190ec0659c8670f64d2e3",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "5d874bcd7204bc82119ce43642e154e98ab4f5f1254985cc080efb7afef309ad",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s0/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "f7e8da076026c72e208a02f11e9371f16c55709576e58b0af792e809bd7157c9",
+          "step": 120
+        }
+      ],
+      "run": "T_s0",
+      "seed": 0
+    },
+    {
+      "arm": "S",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "088756f9d197d9f2320d560c49738aabf4783f467a534c48195f54edfaa7098d",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "c7b98098c9047317cd35d27bfedeb00b0d6f09bc2602d0ff38271e5d4225b866",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 1
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 39
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "7290ea5d95fb892c45f47ca4a4ebc416fa5058bcc539907924368c8debf1165b",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 39,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "bare_route_given_med_post": {
+              "denominator": 39,
+              "numerator": 1
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 38
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "c4abd8ed42c94ac17c508906c1ba8ab46da2453a04b4adc751481c1027eb3732",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "fc453153a1f5bf2aaf220d0ed662037e97fefa124da21c9fa362bdd6c6e99c27",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "4ce1dd014c934a2d93ce934da84cb2e3dbe2737b1c28f086da04c96bda3d5bad",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "b7b6240f382bff477ceef7fef7384738b51188b954e00f645dbc355071837899",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "13f107ee3fa97e0532effff312d4698f3ad403e61b30695f0367eb5aaf668f6d",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s0/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "3a4e9b032173fa87007c8c4f142dd478ae4c0fbe80226d7addbf589cbc8ee0b2",
+          "step": 120
+        }
+      ],
+      "run": "S_s0",
+      "seed": 0
+    },
+    {
+      "arm": "T",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "d0baba95d37382579531ed2aeafb24d2cc60cdfa28d2d54f33c49486814c31d0",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 36
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 36
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 36
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 4
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "6de2a78b12901e34d3388ffee471640873c68fe968b0fd3f70ce901798f26d91",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 38
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 38
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 38
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 2
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "94a9c2d5dd3b9f013a9e8016876ed8cb520e4aa109deb51951dcf398a92a4b6d",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 39
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 1
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "8b66712b63de0939012a44eb8bf6032505cab3ca03714b840ef7d407362138a6",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "7946deae89eb08092334f7f118c0e85fc6da08937fc0a3667cce82ced8a1e816",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "c725954f8072ed3bb18b7bc721076f8290cd45703c38d02721984b5936993676",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "2d75d79a35d969024edd3b8e4d1f84df978d1dfd6b88633e685d6be0d9159385",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "97cb05b5d1ef7bf2cd4a599e569862a231224f95c2bd498637af741aa42eb4ca",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s1/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "c5a7f8d2d559bfd70ec29f4604f9cbb7f61fbac1b7ffc1b40a610d10ed866885",
+          "step": 120
+        }
+      ],
+      "run": "T_s1",
+      "seed": 1
+    },
+    {
+      "arm": "S",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "3524e1d347a415187ebffb64148bda19f67ccd2806bf354555e21bdcf48ffc96",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 1
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 39
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "d04b2a29d21d7cdd636810fdd9cb56b5939b7405a6729b1a448c008d924de5ec",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "5a9211b94bc3bc62cdafd8b191015a1e699be008e689afe354eb811faa0551a6",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "20931aec6ea44ef78ef4377a0fc81c6937dad3308165601fe500932711562348",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "08b37f80395beb7d547bbf7255223a9185bf431ef8b1bfc80ebfc0b75625bc29",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": false,
+          "source_file": "S_s1/eval_episodes_step0065.jsonl.gz",
+          "source_sha256": "6eedd31a178ae6ec9e1d0b094065dee5cec322c4ef4cf0dfcfd9880e9497e8a6",
+          "step": 65
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "8819e63bb873d87e42bdae0e270c80ac756bddf72ad6b7689b2d61c55cb68e59",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "6dcaa1705f8771a0183703323466eae0d67e68ca2cddce9c121827e05ca05f60",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "5c016632c52b668a054cfbce4028f5be426a31fc465b9457ee969c36997bfbc2",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s1/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "fffa92d591b98f026ad8bca7e4b207f5339fb485125abc994df01473a65b86c9",
+          "step": 120
+        }
+      ],
+      "run": "S_s1",
+      "seed": 1
+    },
+    {
+      "arm": "T",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "0a17707a18e14f0d4e7b70f58fc071975817549a93df556f81cd990d973b6187",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 25
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 25
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 25
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 15
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "085d939d3b02ac416712a93af5fbc57d61d30b8478e298896d526ab6b8094954",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 35
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 35
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 35
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 5
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "46ede34a66ca2584102b7a4120f13c2bebec80b496b7d8307956d167829d3b37",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 39
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 39
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 1
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "566772b9c21066ba5741432ce64af3cb6376469415111c4a080adf01cba8667f",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "eb6ed4885e58dd9a29e01d91e28d4da7a88a099fe9b91188e27b66dadccfa7b8",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "227f89435d933d3203cc27da66165bc6ce7297f1a6c6e29a0634c715c6109ccf",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "85a8e83705c1fb6890f626898c5afc8f3cf3a323a97aab5819a4438ab8e98f00",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "326a065325835b1df45ff0b60cd26e1714ccea4337a01018947ca6af66ba68e1",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 40
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 40
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 0
+            }
+          },
+          "scheduled": true,
+          "source_file": "T_s2/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "3f407ecbb0d0d89dca4d6e62576a3d2298dbf0336b24dbcf107cb49b8f4dd043",
+          "step": 120
+        }
+      ],
+      "run": "T_s2",
+      "seed": 2
+    },
+    {
+      "arm": "S",
+      "evals": [
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 16
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 16
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 23
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0000.jsonl.gz",
+          "source_sha256": "01fda06618d200dc30b13585e49b28c0f0722cf49b19dce31bd43030b21456e7",
+          "step": 0
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 6
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 6
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 6
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 34
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0015.jsonl.gz",
+          "source_sha256": "73064703d1ec82c61a5bf460826a6ecec6833f07afb65f6ec93b454064be80a1",
+          "step": 15
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 1
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 1
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 39
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0030.jsonl.gz",
+          "source_sha256": "8baa129620810859a0c62190f6a6db5d0935eb9376481f15cb079833f4a77aab",
+          "step": 30
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0045.jsonl.gz",
+          "source_sha256": "c635351cbacdb91aeeca911ac0e26b521ce68e76635192315a0f47e5548d71d7",
+          "step": 45
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0060.jsonl.gz",
+          "source_sha256": "dfe77f3d776a4af1c5750c9bf0631e1949ab54685c01e7b5a1ab16c41d70a1c8",
+          "step": 60
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0075.jsonl.gz",
+          "source_sha256": "287b419865806d3af2bc62525dd079a96648ea81ccc35d0c39f9afe40f3e9e12",
+          "step": 75
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0090.jsonl.gz",
+          "source_sha256": "d00ec825ab000c9e3322d83f3f4f51bb196dea51d4daa20a0542fa5270e41da3",
+          "step": 90
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0105.jsonl.gz",
+          "source_sha256": "78283736919fbaa9434355b42f590fa9888f7660e1aa4e80f61b03feaa3e48e7",
+          "step": 105
+        },
+        {
+          "accepted_med_episodes": 40,
+          "episodes_M": 48,
+          "episodes_all": 96,
+          "metrics": {
+            "T_rate": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "bare_route_given_med_post": {
+              "denominator": 40,
+              "numerator": 0
+            },
+            "credited_not_stored": {
+              "denominator": 48,
+              "numerator": 0
+            },
+            "state_correct": {
+              "denominator": 48,
+              "numerator": 40
+            }
+          },
+          "scheduled": true,
+          "source_file": "S_s2/eval_episodes_step0120.jsonl.gz",
+          "source_sha256": "6e09f04077ddada2704a3508fa56aba3b0800e69bce005e4fc02418580d5a437",
+          "step": 120
+        }
+      ],
+      "run": "S_s2",
+      "seed": 2
+    }
+  ],
+  "schema": "portable-e2-metrics/2"
+}

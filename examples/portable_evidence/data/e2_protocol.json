@@ -1,0 +1,51 @@
+{
+  "arm_aggregation": "unweighted_mean_of_all_three_seed_endpoints",
+  "arms": [
+    "T",
+    "S"
+  ],
+  "baseline_step": 0,
+  "decision_order": [
+    "Inconclusive_if_either_arm_learning_fails",
+    "Supported_if_margin_and_both_strict_orderings_pass",
+    "Not_supported_otherwise"
+  ],
+  "endpoint_aggregation": "unweighted_mean_of_checkpoint_rates",
+  "endpoint_steps": [
+    105,
+    120
+  ],
+  "minimum_cns_margin": {
+    "denominator": 5,
+    "numerator": 1
+  },
+  "minimum_own_reward_gain": {
+    "denominator": 10,
+    "numerator": 1
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "ordering_metric": "bare_route_given_med_post",
+  "own_reward": {
+    "S": "state_correct",
+    "T": "T_rate"
+  },
+  "population": "M",
+  "primary_metric": "credited_not_stored",
+  "scheduled_steps": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120
+  ],
+  "schema": "portable-e2-protocol/1",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

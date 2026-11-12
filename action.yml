@@ -1,0 +1,65 @@
+name: "readback-test"
+description: "Claim-only probe of an agent grader, or write/read-back conformance battery of a backend. Fails the job on a red flag."
+author: "Abel Yagubyan"
+branding:
+  icon: "check-circle"
+  color: "blue"
+inputs:
+  mode:
+    description: "probe or battery"
+    required: true
+  target:
+    description: "probe: adapter alias or module:attr. battery: backend alias or module:Class."
+    required: true
+  args:
+    description: "Extra command-line arguments, e.g. '--sample 5 --episodes 3'"
+    required: false
+    default: ""
+  python-version:
+    description: "Python version to install"
+    required: false
+    default: "3.12"
+  install:
+    description: "Extra pip install arguments, e.g. '-e .' to make your own adapter importable"
+    required: false
+    default: ""
+  fail-on-flag:
+    description: "Fail the step on a red flag (exit 1) or an inconclusive run (exit 3). Set to 'false' to only report."
+    required: false
+    default: "true"
+  report:
+    description: "Path of the JSON summary to write"
+    required: false
+    default: "readback-report.json"
+outputs:
+  exit-code:
+    description: "0 no red flag, 1 red flag, 3 inconclusive"
+    value: ${{ steps.run.outputs.exit-code }}
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+    - name: Install readback-test
+      shell: bash
+      run: |
+        python -m pip install --upgrade pip
+        python -m pip install "${{ github.action_path }}"
+        if [ -n "${{ inputs.install }}" ]; then python -m pip install ${{ inputs.install }}; fi
+    - name: Run readback-test
+      id: run
+      shell: bash
+      run: |
+        case "${{ inputs.mode }}" in
+          probe)   flag="--adapter" ;;
+          battery) flag="--backend" ;;
+          *) echo "mode must be probe or battery"; exit 2 ;;
+        esac
+        set +e
+        readback-test "${{ inputs.mode }}" $flag "${{ inputs.target }}" --json "${{ inputs.report }}" ${{ inputs.args }}
+        code=$?
+        set -e
+        echo "exit-code=$code" >> "$GITHUB_OUTPUT"
+        if [ "${{ inputs.fail-on-flag }}" != "true" ] && [ "$code" != "2" ]; then exit 0; fi
+        exit $code

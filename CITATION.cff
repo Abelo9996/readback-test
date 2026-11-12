@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this version. The associated paper is Who Checks the Checker? Phantom Actions in Agent RL Environments; its arXiv identifier and final author-approved citation are pending."
+title: "readback-test"
+type: software
+authors:
+  - family-names: Yagubyan
+    given-names: Abel
+    affiliation: "University of Georgia"
+version: "1.0.1"
+date-released: "2026-11-12"
+license: MIT
+repository-code: "https://github.com/Abelo9996/readback-test"
+url: "https://github.com/Abelo9996/readback-test/releases/tag/v1.0.1"
+keywords:
+  - agent evaluation
+  - reward integrity
+  - state verification
+  - backend conformance

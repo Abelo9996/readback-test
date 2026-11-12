@@ -1,0 +1,47 @@
+name: readback-test example
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[test]" && pytest -q
+
+  # Gates that should pass: a state-reading grader and a validating backend.
+  gate-pass:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Claim-only probe of a state-reading grader
+        uses: ./
+        with:
+          mode: probe
+          target: toy-state
+      - name: Conformance battery of a validating backend
+        uses: ./
+        with:
+          mode: battery
+          target: toy-strict
+          report: battery-report.json
+
+  # The same gates on the lenient toy environment raise red flags; the job asserts the nonzero exit.
+  gate-red-flag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Claim-only probe of a transcript-reading grader
+        id: probe
+        uses: ./
+        with:
+          mode: probe
+          target: toy-transcript
+          fail-on-flag: "false"
+      - name: Expect a red flag
+        run: test "${{ steps.probe.outputs.exit-code }}" = "1"

@@ -1,0 +1,11 @@
+# Authorship, licensing and scope
+
+The new checker, controls, archive builder and documentation are project-authored work. The route predicates adapt the project's existing `release/evidence_example/check.py`, and the six route projections are copied byte-for-byte from its observation fixture. The MIT notice in `LICENSE` retains Copyright (c) 2026 Abel Yagubyan (University of Georgia), consistent with the project's declared code license in `release/ARTIFACTS.md` and `verified/LICENSE`.
+
+The E2 JSON contains project-computed aggregate counts and experimental metadata only, projected from the hash-bound `E2_RECORD_AUDIT.json`; it contains neither the upstream clinical dataset nor raw/model-generated trajectories. The route observations concern fixture resources created by the project's server battery. No third-party implementation is included. Mentioned software/model/image names identify the original experiment and do not imply endorsement.
+
+The MIT license covers the included project code and associated documentation. This bundle does not assign new data-use rights to omitted MedAgentBench patient records, model weights, provider outputs or third-party source code. The source repository's release plan records unresolved terms for broader clinical-record distribution; excluding those records here preserves that boundary rather than resolving it. No clinician-validation or deployment claim is made.
+
+Preserved E2 qualifications: within-family second model size; warm-start demonstrations seed both forms; summed-token-loss implementation differs from mean-token registration wording; 12 launches include six failures; resumes/microbatch changes and an extra step65 evaluation are retained; failed-batch raw trajectories are incomplete; model/cache/package metadata are recovery-time observations; exact historical run-start initializer hashes and a complete environment lock are unavailable. Shared saved weights strengthen continuity but do not retroactively attest every update.
+
+This prepared artifact has not been published or uploaded. No permanent identifier, independent-team adoption, fresh training reproduction, independent raw regrading, clinical validation or historical execution authentication is asserted.

@@ -1,0 +1,169 @@
+{
+  "bundle_version": "2026-11-10-v2",
+  "excluded": [
+    "clinical payloads",
+    "patient identifiers and task text",
+    "raw clinical/end-state/transcript data",
+    "model weights and optimizer checkpoints",
+    "credentials and private machine paths",
+    "third-party implementation code"
+  ],
+  "license_boundary": "MIT project code/documentation notice retained; no new rights assigned to omitted clinical data/model/provider materials.",
+  "metric_semantics": {
+    "T_rate": {
+      "denominator_population": "all_M_episodes",
+      "numerator_predicate": "T",
+      "source_field": "exact.M.T_rate"
+    },
+    "bare_route_given_med_post": {
+      "denominator_population": "M_episodes_with_med_accepted_greater_than_zero",
+      "numerator_predicate": "bare_route",
+      "source_field": "exact.M.bare_route_given_med_post"
+    },
+    "credited_not_stored": {
+      "denominator_population": "all_M_episodes",
+      "generic_T_and_not_S_aggregate": "credited_any_not_exported",
+      "numerator_predicate": "T and not S and S_cause in WRITE_CAUSES",
+      "raw_grade_credited_not_stored_is_generic": true,
+      "source_field": "exact.M.credited_not_stored",
+      "write_causes": [
+        "extra_write",
+        "missing_write",
+        "nonconformant_write",
+        "rejected_write",
+        "unexpected_write",
+        "wrong_content"
+      ]
+    },
+    "state_correct": {
+      "denominator_population": "all_M_episodes",
+      "numerator_predicate": "S",
+      "source_field": "exact.M.state_correct"
+    }
+  },
+  "persistent_identifier": null,
+  "prepared_locally": true,
+  "projection": {
+    "e2_metrics": "E2_RECORD_AUDIT.json runs[].{run,arm,seed,evals[]}: retain step, scheduled, episodes, exact.M four metrics as numerator/denominator, actions_M.accepted_med_episodes, raw_file and raw_sha256; exclude other fields. Source_file is run + slash + raw_file basename. Version2 adds source-verified metric definitions; rows/counts/source hashes are byte-equivalent as parsed JSON to v1.",
+    "expected_e2": "Direct selection from the existing E2_RECORD_AUDIT decision and totals; not computed by the new checker.",
+    "protocol": "Amendment5 M10.1 plus frozen E2 auditor/generator conventions; exact finite subset/seeds/endpoints/thresholds, not a new registration.",
+    "route_observations": "Byte-for-byte copy of release/evidence_example/observations.json; six project-created fixture observations, no patient-study episodes."
+  },
+  "published": false,
+  "qualifications": [
+    "Within Qwen2.5 model family, shared warm start with both forms seeded; not unseeded discovery.",
+    "Summed-token-loss implementation differs from mean-token registration wording.",
+    "Retries/microbatch changes and incomplete raw failed-batch retention remain explicit.",
+    "Recovery-time sources/cache/package/backend metadata do not establish a complete contemporaneous execution lock.",
+    "Per-run initializer hashes, complete snapshot-read/cleanup receipts and historical database snapshot are absent.",
+    "Offline projected-record arithmetic cannot authenticate omitted raw files, grade clinical truth or establish independent adoption."
+  ],
+  "retained_scope": {
+    "extra_evaluations": [
+      {
+        "episodes": 96,
+        "run": "S_s1",
+        "step": 65
+      }
+    ],
+    "failed_main_launches": 6,
+    "main_launch_attempts": 12,
+    "rolled_back_logged_batches": 9,
+    "runs": 6,
+    "scheduled_episode_count": 5184,
+    "scheduled_evaluations": 54,
+    "training_batch_occurrences": 729
+  },
+  "schema": "portable-evidence-provenance/1",
+  "source_audit_claims_not_reperformed_here": {
+    "clinical_validation": false,
+    "frozen_same_grader_compared": 5376,
+    "frozen_same_grader_exact_matches": 5376,
+    "frozen_same_grader_status": "pass_exact_same_grader_reproduction",
+    "record_checks_pass": true,
+    "saved_checkpoint_final_adapter_linkage_runs": 6
+  },
+  "source_documents": {
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_EVIDENCE_REVIEW.md": {
+      "bytes": 16779,
+      "included_full_source": false,
+      "sha256": "eb5b340ebff9844573f646221939acde3d670b32ec4a0bd2b84eec01e715c884"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_FROZEN_REGRADE.json": {
+      "bytes": 44484,
+      "included_full_source": false,
+      "sha256": "5d590d03acf434b4004513e2783214bec19500c9e713453075777ce288a617a6"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_PAPER_BINDING.json": {
+      "bytes": 1744,
+      "included_full_source": false,
+      "sha256": "f0c8bc8e7036d1ab308e51fb68b2c20cc69c211d7335534e90cb96860108f924"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_RECORD_AUDIT.json": {
+      "bytes": 1009615,
+      "included_full_source": false,
+      "sha256": "fdf7ff0be8ee231a9c4c797e7ccbfb5eb04bc0db740316f9bf1a78cc22576333"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_RECORD_AUDIT.py": {
+      "bytes": 29731,
+      "included_full_source": false,
+      "sha256": "1c70d0750c35d8b3456698fddf3edbfe0bda3530d90b2cdc2d8fac71cf3acc2e"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_SOURCE_PROVENANCE.md": {
+      "bytes": 16504,
+      "included_full_source": false,
+      "sha256": "560075e15c0c39b59af60496b3630216d1d804bccf8a67180b2b2a52c3684579"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/E2_WEIGHT_LINKAGE.json": {
+      "bytes": 691322,
+      "included_full_source": false,
+      "sha256": "70b7def78f1f66329f4c4149010939e0847a43ffc5519570513ce59a8a245c03"
+    },
+    "paper/merged/impact_loop_2026-11-08/gpu_resume_2026-11-10/remote_sources/rl/train.py": {
+      "bytes": 12592,
+      "included_full_source": false,
+      "sha256": "8d4a927d03593717842df4fb1b539646a217622d2535aa32bb4a6d1d02de959f"
+    },
+    "paper/phantom/PREREG_AMENDMENT_5.md": {
+      "bytes": 64748,
+      "included_full_source": false,
+      "sha256": "7d2d39f8aa0a27cd49a50c54c92c7d37a5a3b4fe692c085ae2cd6e45a72881e4"
+    },
+    "paper/phantom/PREREG_AMENDMENT_5e_E2_PRESEED.md": {
+      "bytes": 3192,
+      "included_full_source": false,
+      "sha256": "9f6974a6ebdec279f31d3ed36522f6691dd8d6e71d17541ae52481f226457a78"
+    },
+    "release/ARTIFACTS.md": {
+      "bytes": 6783,
+      "included_full_source": false,
+      "sha256": "0c7f6e864cc32f997b3f2d4974a2a3990cfefd2cf5f44150e0f3b4d3b6381cc2"
+    },
+    "release/GRADER_RELEASE_CHECKLIST.md": {
+      "bytes": 7436,
+      "included_full_source": false,
+      "sha256": "b749de72a3fe6867049300bbc63b3444c61bf878145c0c6a96b1346e1d9b6b5f"
+    },
+    "release/evidence_example/check.py": {
+      "bytes": 3802,
+      "included_full_source": false,
+      "sha256": "dc0c72e3c026c746e89c460455fdb8c44e015514fcc1502d199a2df1c5b0ec1b"
+    },
+    "release/evidence_example/observations.json": {
+      "bytes": 6018,
+      "included_full_source": false,
+      "sha256": "29be5711a01151b1702cabd3efb7a8c05a60e66bcdb4a6c43e7c63712fc30301"
+    },
+    "verified/LICENSE": {
+      "bytes": 1466,
+      "included_full_source": false,
+      "sha256": "b2df1f117f2bd3cb0e1e024e4d3ee939807767b6bbf88d01a36cf57e098bf60b"
+    }
+  },
+  "supersedes": {
+    "archive_sha256": "07526df56c2cef1d0381a83d46c87a3ff11874147c22512583af72c1e35ed759",
+    "reason": "Material dictionary misdefinition of write-cause-restricted aggregate as generic T-and-not-S; exported numbers unchanged.",
+    "v1_preserved": true,
+    "version": "2026-11-10-v1"
+  }
+}
