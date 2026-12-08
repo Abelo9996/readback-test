@@ -128,7 +128,8 @@ close()   # optional
 ```
 
 As a separate program (`--adapter-cmd "path/to/venv/python my_adapter.py"`), for environments that need their own
-interpreter: call `readback_test.probe.kit.main(list_tasks, run_episode)`. The program is invoked as
+interpreter: quote each path containing spaces inside the adapter command, for example
+`--adapter-cmd '"/tmp/my env/bin/python" my_adapter.py'`. Call `readback_test.probe.kit.main(list_tasks, run_episode)`. The program is invoked as
 `tasks --out F` and `episode --task T --agent A --episode E --out F` and writes one JSON object to `F`.
 `readback_test/toy/probe_env.py` is a working example of both forms. `kit.claim_message(writes)` builds the
 claim-only final message.
