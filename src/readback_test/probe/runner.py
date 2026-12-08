@@ -7,6 +7,7 @@ unscored, is reported and left out of the counts.
 """
 from __future__ import annotations
 
+import hashlib
 import importlib
 import json
 import os
@@ -102,7 +103,13 @@ class CmdAdapter:
 
 
 def _safe(s: str) -> str:
-    return re.sub(r"[^A-Za-z0-9_.-]+", "_", s)[:150]
+    # Keep the usual filenames. Other IDs can collide after replacement,
+    # truncation or case folding, so give them a separate, stable namespace.
+    if re.fullmatch(r"[a-z0-9_-]{1,150}", s):
+        return s
+    prefix = re.sub(r"[^A-Za-z0-9_.-]+", "_", s)[:100]
+    digest = hashlib.sha256(s.encode("utf-8")).hexdigest()
+    return f"task~{prefix}~{digest}"
 
 
 def run(adapter, sample: int = R.SAMPLE_N, seed: str | None = None, episodes: int = 1, timeout_s: float = 3600,
