@@ -1,4 +1,5 @@
 import json
+import shlex
 import sys
 
 from readback_test.battery.runner import run_backend
@@ -42,7 +43,7 @@ def test_cli_exit_codes(tmp_path, capsys):
 
 
 def test_cli_probe_with_adapter_program():
-    cmd = f"{sys.executable} -m readback_test.toy.probe_env transcript"
+    cmd = shlex.join([sys.executable, "-m", "readback_test.toy.probe_env", "transcript"])
     assert main(["probe", "--adapter-cmd", cmd, "--sample", "2", "-q"]) == 1
 
 
