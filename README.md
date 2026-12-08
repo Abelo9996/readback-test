@@ -204,13 +204,16 @@ this contract. In-process adapters enforce the same conditions without HTTP.
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: Abelo9996/readback-test@v1.0.1
+- uses: Abelo9996/readback-test@9563c9cd9332dddd97a71260afd1dbc33414dcee
   with:
     mode: probe                      # or battery
     target: mypkg.myenv:make_adapter # adapter (probe) or backend (battery)
     install: "-e ."                  # makes your adapter importable
     args: "--sample 10"
 ```
+
+The example pins the episode-export fix. With the older v1.0.1 tag, distinct task IDs such as
+`ticket 1` and `ticket_1` can overwrite each other’s episode files when using `probe --out`.
 
 The step fails on exit code 1 or 3 unless `fail-on-flag: "false"`; the code is in the `exit-code` output and the
 JSON summary in `report` (default `readback-report.json`). `.github/workflows/example.yml` runs the test suite and

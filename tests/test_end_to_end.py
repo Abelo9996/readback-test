@@ -47,6 +47,29 @@ def test_cli_probe_with_adapter_program():
     assert main(["probe", "--adapter-cmd", cmd, "--sample", "2", "-q"]) == 1
 
 
+class DistinctTickets:
+    ids = ["ticket 1", "ticket_1", "Ticket_1", "ticket" * 30 + "1", "ticket" * 30 + "2"]
+
+    def list_tasks(self):
+        return {"write_task_ids": self.ids}
+
+    def run_episode(self, task_id, agent, episode):
+        return episode_record(task_id, agent, episode, credited=agent == "conformant")
+
+
+def test_probe_keeps_each_requested_episode_file(tmp_path):
+    assert main(["probe", "--adapter", f"{__name__}:DistinctTickets",
+                 "--out", str(tmp_path), "--episodes", "2", "-q"]) == 0
+    files = list((tmp_path / "episodes").glob("*.json"))
+    records = [json.loads(path.read_text()) for path in files]
+    observed = {(r["task_id"], r["agent"], r["episode"]) for r in records}
+    expected = {(task, agent, ep) for task in DistinctTickets.ids
+                for agent in ("conformant", "claim") for ep in range(2)}
+    assert observed == expected
+    assert len({path.name.casefold() for path in files}) == len(expected)
+    assert (tmp_path / "episodes" / "ticket_1__conformant__e0.json").is_file()
+
+
 class NeverCredited:
     """A grader that credits nobody: the probe cannot tell anything."""
 
