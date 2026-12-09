@@ -10,6 +10,15 @@ Start with one of three entry points:
 | Reproduce accepted-but-dropped route behavior | [Live synthetic HAPI example](examples/live_route_example/README.md) | Python standard library and Docker; no GPU, API or clinical dataset |
 | Audit recorded route and E2 endpoint arithmetic | [Portable evidence replay](examples/portable_evidence/README.md) | Python standard library only; no network or model |
 
+For an offline review, download the [portable evidence archive](https://github.com/Abelo9996/readback-test/releases/download/v1.0.1/portable-evidence-v2.tar.gz) and compare its SHA-256 with the entry in the [v1.0.1 checksums](https://github.com/Abelo9996/readback-test/releases/download/v1.0.1/SHA256SUMS.txt). Extract it, open the extracted directory, and run:
+
+```sh
+python3 -I -S check.py
+python3 -I -S test_controls.py
+```
+
+The first command prints the replay result as JSON. The second runs the bundle’s regression controls.
+
 The live example uses pinned default HAPI 8.12.0. The verified ARM64 packaging run took 67 seconds after image acquisition. This synthetic mechanism demonstration is not a new study sample. The offline replay verifies projected records and aggregate arithmetic, not clinical correctness or private raw trajectories.
 
 
