@@ -7,7 +7,9 @@ Agent evaluation toolkit for Python. Check reported actions against recorded sta
   <img src="docs/workflow.gif" alt="Replay summary compares mean credit without stored evidence and reward gain for both recorded arms." width="880">
 </picture>
 
-[Open the portable replay](examples/portable_evidence/README.md) · [Read the field definitions](examples/portable_evidence/DATA_DICTIONARY.md) · [Download the interactive view](docs/recorded-result.html).
+[Open the portable replay](examples/portable_evidence/README.md) · [Read the field definitions](examples/portable_evidence/DATA_DICTIONARY.md) · [Open the viewer file](docs/recorded-result.html).
+
+To use the viewer, choose **Download raw file** on GitHub and open the saved HTML in your browser. Expand either recorded arm to see its exact endpoint fractions.
 
 Version **1.0.1**. A claim-only grader probe, a backend conformance battery, and standalone evidence examples for *Who Checks the Checker? Phantom Actions in Agent RL Environments*. The paper's author-approved arXiv record is pending.
 
