@@ -20,7 +20,12 @@ function openLinkedArm() {
 }
 document.querySelector("nav").addEventListener("click", (event) => {
   const id = event.target.hash?.slice(1);
-  if (id === "arm-s" || id === "arm-t") document.getElementById(id).open = true;
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (id === "arm-s" || id === "arm-t") {
+    const arm = document.getElementById(id);
+    arm.open = true;
+    arm.querySelector("summary").focus({preventScroll: true});
+  }
 });
 window.addEventListener("hashchange", openLinkedArm);
 openLinkedArm();
