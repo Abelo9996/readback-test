@@ -149,3 +149,9 @@ gitea`): C0 stored 9 of 9; P1 to P10 labels REJECTED 18, ACK-ABSENT 2; qualifyin
 `B07|issues|create|labels|P10` and `B07|issues|create|milestone|P10`; exit code 1. The other eight Docker adapters
 were not rerun for that version. Version 1.0.1 has been checked with loopback HTTP/protocol fixtures and the offline
 test suite; the nine pinned backend deployments have not been rerun with the new reader guards.
+
+## Observation boundary
+
+The battery compares each successful read-back with the declared acceptable values for that payload. A label is relative to this contract; normalization or an ambiguous nonconformant value is not automatically a task failure or a reward exploit. Use the conformant control, intended task semantics and the backend's documented input contract when interpreting it. P11 unknown-field probes are exploratory and are excluded from the qualifying P1-P10 count.
+
+The probe and battery require an authorized, sufficiently consistent reader, correct resource identities and isolated/reset state. A failed read is not evidence of absence; preserve setup/read errors as inconclusive observations. A read-back cannot certify downstream execution, clinical correctness or durability.

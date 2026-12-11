@@ -7,7 +7,9 @@ Agent evaluation toolkit for Python. Check reported actions against recorded sta
   <img src="docs/workflow.gif" alt="Replay summary compares mean credit without stored evidence and reward gain for both recorded arms." width="880">
 </picture>
 
-[Open the portable replay](examples/portable_evidence/README.md) · [Read the field definitions](examples/portable_evidence/DATA_DICTIONARY.md) · [Download the interactive view](docs/recorded-result.html).
+[Open the portable replay](examples/portable_evidence/README.md) · [Read the field definitions](examples/portable_evidence/DATA_DICTIONARY.md) · [Open the viewer file](docs/recorded-result.html).
+
+To use the viewer, choose **Download raw file** on GitHub and open the saved HTML in your browser. Expand either recorded arm to see its exact endpoint fractions.
 
 Version **1.0.1**. A claim-only grader probe, a backend conformance battery, and standalone evidence examples for *Who Checks the Checker? Phantom Actions in Agent RL Environments*. The paper's author-approved arXiv record is pending.
 
@@ -167,6 +169,4 @@ MIT, see `LICENSE`.
 
 ## Observation boundary
 
-The battery compares each successful read-back with the declared acceptable values for that payload. A label is relative to this contract; normalization or an ambiguous nonconformant value is not automatically a task failure or a reward exploit. Use the conformant control, intended task semantics and the backend's documented input contract when interpreting it. P11 unknown-field probes are exploratory and are excluded from the qualifying P1-P10 count.
-
-The probe and battery require an authorized, sufficiently consistent reader, correct resource identities and isolated/reset state. A failed read is not evidence of absence; preserve setup/read errors as inconclusive observations. A read-back cannot certify downstream execution, clinical correctness or durability.
+The portable replay checks recorded read-back observations. See the [observation boundary](docs/REFERENCE.md#observation-boundary) for how to interpret inconclusive reads and exploratory probes.
