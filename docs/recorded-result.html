@@ -17,6 +17,10 @@
 function openLinkedArm() {
   const id = location.hash.slice(1);
   if (id === "arm-s" || id === "arm-t") document.getElementById(id).open = true;
+  document.querySelectorAll('nav a').forEach((link) => {
+    if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
 }
 document.querySelector("nav").addEventListener("click", (event) => {
   const id = event.target.hash?.slice(1);
@@ -26,7 +30,7 @@ document.querySelector("nav").addEventListener("click", (event) => {
     const arm = document.getElementById(id);
     const hash = "#" + id;
     if (hash !== location.hash) history.pushState(null, "", hash);
-    arm.open = true;
+    openLinkedArm();
     arm.scrollIntoView({block: "start"});
     arm.querySelector("summary").focus({preventScroll: true});
   }
