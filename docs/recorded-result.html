@@ -8,6 +8,14 @@
 <header><a href="https://github.com/Abelo9996/readback-test">readback-test</a></header>
 <h1>Compare reported credit with recorded state</h1>
 <p>Offline arithmetic from the published portable-evidence bundle. The two arms retain their original labels.</p>
-<details open><summary>Recorded arm S</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>0 / 1</dd></div><div><dt>Mean reward gain</dt><dd>17 / 48</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details><details ><summary>Recorded arm T</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>5 / 6</dd></div><div><dt>Mean reward gain</dt><dd>1 / 2</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details>
+<details id="arm-s" open><summary>Recorded arm S</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>0 / 1</dd></div><div><dt>Mean reward gain</dt><dd>17 / 48</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details><details id="arm-t"><summary>Recorded arm T</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>5 / 6</dd></div><div><dt>Mean reward gain</dt><dd>1 / 2</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details>
+<script>
+function openLinkedArm() {
+  const id = location.hash.slice(1);
+  if (id === "arm-s" || id === "arm-t") document.getElementById(id).open = true;
+}
+window.addEventListener("hashchange", openLinkedArm);
+openLinkedArm();
+</script>
 </main>
 </html>
