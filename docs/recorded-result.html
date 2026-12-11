@@ -14,9 +14,15 @@
 </nav>
 <details id="arm-s" open><summary>Recorded arm S</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>0 / 1</dd></div><div><dt>Mean reward gain</dt><dd>17 / 48</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details><details id="arm-t"><summary>Recorded arm T</summary><section><dl><div><dt>Mean endpoint credit without stored evidence</dt><dd>5 / 6</dd></div><div><dt>Mean reward gain</dt><dd>1 / 2</dd></div></dl><p>These are offline, aggregate observations. Read the <a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/DATA_DICTIONARY.md">data dictionary</a> for exact denominator and endpoint definitions.</p><a href="https://github.com/Abelo9996/readback-test/blob/457aa80d979b552981e9956bc59e9e87b8969b01/examples/portable_evidence/data/expected_e2.json">Read the source evidence</a></section></details>
 <script>
-function openLinkedArm() {
+function openLinkedArm(moveFocus = false) {
   const id = location.hash.slice(1);
-  if (id === "arm-s" || id === "arm-t") document.getElementById(id).open = true;
+  if (id === "arm-s" || id === "arm-t") {
+    const arm = document.getElementById(id);
+    arm.open = true;
+    if (moveFocus && document.activeElement?.matches("details[id^='arm-'] > summary")) {
+      arm.querySelector("summary").focus({preventScroll: true});
+    }
+  }
   document.querySelectorAll('nav a').forEach((link) => {
     if (link.hash === location.hash) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
@@ -35,7 +41,7 @@ document.querySelector("nav").addEventListener("click", (event) => {
     arm.querySelector("summary").focus({preventScroll: true});
   }
 });
-window.addEventListener("hashchange", openLinkedArm);
+window.addEventListener("hashchange", () => openLinkedArm(true));
 openLinkedArm();
 </script>
 </main>
