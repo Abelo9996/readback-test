@@ -2,6 +2,13 @@
 
 Agent evaluation toolkit for Python. Check reported actions against recorded state changes, and replay portable evidence without a model or network connection.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/recorded-result.png">
+  <img src="docs/workflow.gif" alt="Replay summary compares mean credit without stored evidence and reward gain for both recorded arms." width="880">
+</picture>
+
+[Open the portable replay](examples/portable_evidence/README.md) · [Read the field definitions](examples/portable_evidence/DATA_DICTIONARY.md) · [Download the interactive view](docs/recorded-result.html).
+
 Version **1.0.1**. A claim-only grader probe, a backend conformance battery, and standalone evidence examples for *Who Checks the Checker? Phantom Actions in Agent RL Environments*. The paper's author-approved arXiv record is pending.
 
 Choose the evidence path that matches your question.
