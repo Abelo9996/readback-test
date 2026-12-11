@@ -22,8 +22,12 @@ document.querySelector("nav").addEventListener("click", (event) => {
   const id = event.target.hash?.slice(1);
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   if (id === "arm-s" || id === "arm-t") {
+    event.preventDefault();
     const arm = document.getElementById(id);
+    const hash = "#" + id;
+    if (hash !== location.hash) history.pushState(null, "", hash);
     arm.open = true;
+    arm.scrollIntoView({block: "start"});
     arm.querySelector("summary").focus({preventScroll: true});
   }
 });
