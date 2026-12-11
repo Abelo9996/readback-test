@@ -1,10 +1,10 @@
 # readback-test
 
-**Did the agent actually do it?** Read back the environment’s state to see whether a reported action took effect. Try the offline controls or replay the recorded evidence below.
+Agent evaluation toolkit for Python. Check reported actions against recorded state changes, and replay portable evidence without a model or network connection.
 
 Version **1.0.1**. A claim-only grader probe, a backend conformance battery, and standalone evidence examples for *Who Checks the Checker? Phantom Actions in Agent RL Environments*. The paper's author-approved arXiv record is pending.
 
-Start with one of three entry points:
+Choose the evidence path that matches your question.
 
 | Check | Entry point | Requirements |
 |---|---|---|
