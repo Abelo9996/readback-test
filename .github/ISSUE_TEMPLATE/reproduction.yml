@@ -1,0 +1,17 @@
+name: "Report a replay disagreement"
+description: "Identify the evidence bundle, action, expected state transition and observed readback."
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Input and steps
+      description: "Identify the evidence bundle, action, expected state transition and observed readback."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed result
+      description: Include the project version or commit you used.
+    validations:
+      required: true
