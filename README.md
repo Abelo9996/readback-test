@@ -19,7 +19,7 @@ python3 -I -S check.py
 python3 -I -S test_controls.py
 ```
 
-The first command prints the replay result as JSON. The second runs the bundle’s regression controls.
+The first command prints the replay result as JSON. The second runs the bundle’s regression controls. In particular, a response for a different resource ID remains indeterminate. It cannot count as an absent route. See the [stored read statuses](examples/portable_evidence/DATA_DICTIONARY.md).
 
 The live example uses pinned default HAPI 8.12.0. The verified ARM64 packaging run took 67 seconds after image acquisition. This synthetic mechanism demonstration is not a new study sample. The offline replay verifies projected records and aggregate arithmetic, not clinical correctness or private raw trajectories.
 
